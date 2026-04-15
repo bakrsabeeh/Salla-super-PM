@@ -1,0 +1,35 @@
+#!/bin/bash
+# Salla PM OS — Session Start Hook
+# Runs when Claude Code starts a new session
+
+KNOWLEDGE_DIR="$(pwd)/knowledge"
+
+if [ -d "$KNOWLEDGE_DIR" ]; then
+  echo "Salla PM OS knowledge base found. Loading context..."
+
+  # Surface key context files for Claude to read
+  if [ -f "$KNOWLEDGE_DIR/pm-context.md" ]; then
+    echo "PM context: $KNOWLEDGE_DIR/pm-context.md"
+  fi
+
+  if [ -f "$KNOWLEDGE_DIR/okrs.md" ]; then
+    echo "OKRs: $KNOWLEDGE_DIR/okrs.md"
+  fi
+
+  # Check for today's brief
+  TODAY=$(date +%Y-%m-%d)
+  if [ -f "$KNOWLEDGE_DIR/briefs/brief-$TODAY.md" ]; then
+    echo "Today's brief found: $KNOWLEDGE_DIR/briefs/brief-$TODAY.md"
+  else
+    echo "No brief for today. Run /salla-briefing to generate one."
+  fi
+
+  # Count knowledge artifacts
+  SPEC_COUNT=$(find "$KNOWLEDGE_DIR/specs" -name "*.md" 2>/dev/null | wc -l | tr -d ' ')
+  DECISION_COUNT=$(find "$KNOWLEDGE_DIR/decisions" -name "*.md" 2>/dev/null | wc -l | tr -d ' ')
+  PERSONA_COUNT=$(find "$KNOWLEDGE_DIR/personas" -name "*.md" 2>/dev/null | wc -l | tr -d ' ')
+
+  echo "Knowledge base: $SPEC_COUNT specs | $DECISION_COUNT decisions | $PERSONA_COUNT personas"
+else
+  echo "No Salla PM OS knowledge base found. Run /salla-setup to get started."
+fi
