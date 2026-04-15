@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Knowledge base (personal PM data — don't commit by default)
+knowledge/
+
+# Editor
+.vscode/
+.idea/
