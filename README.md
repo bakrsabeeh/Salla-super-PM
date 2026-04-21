@@ -22,18 +22,18 @@ Skills reference each other and build on shared context. The `platform-pillars` 
                                            │
     ┌──────────────┬────────────┬──────────┼──────────┬─────────────┬──────────────┐
     ▼              ▼            ▼          ▼          ▼             ▼              ▼
-┌──────────┐ ┌──────────┐ ┌─────────┐ ┌────────┐ ┌────────┐ ┌──────────┐ ┌──────────┐
+┌──────────┐ ┌──────────┐ ┌─────────┐ ┌────────┐ ┌────────┐ ┌──────────┐  ┌──────────┐
 │ Merchant │ │  Define  │ │  Plan   │ │Deliver │ │Measure │ │Communicate│ │ Strategy │
 │  Under-  │ │          │ │         │ │        │ │        │ │           │ │          │
 │ standing │ │          │ │         │ │        │ │        │ │           │ │          │
-├──────────┤ ├──────────┤ ├─────────┤ ├────────┤ ├────────┤ ├──────────┤ ├──────────┤
-│merchant- │ │write-prd │ │prioritize│ │launch- │ │platform│ │status-   │ │okr-      │
-│persona   │ │refine-   │ │roadmap- │ │plan    │ │metrics │ │update    │ │writer    │
-│merchant- │ │spec      │ │builder  │ │retro-  │ │experi- │ │decision- │ │quarterly-│
-│research  │ │          │ │sprint-  │ │facil.  │ │ment-   │ │record    │ │plan      │
-│merchant- │ │          │ │scope    │ │        │ │review  │ │meeting-  │ │          │
-│journey   │ │          │ │         │ │        │ │        │ │prep      │ │          │
-└────┬─────┘ └────┬─────┘ └────┬────┘ └───┬────┘ └───┬────┘ └─────┬────┘ └─────┬────┘
+├──────────┤ ├──────────┤ ├─────────┤ ├────────┤ ├────────┤ ├──────────┤  ├──────────┤
+│merchant- │ │write-prd │ │prioritize│ │launch-│ │platform│ │status-   │  │okr-      │
+│persona   │ │refine-   │ │roadmap- │ │plan    │ │metrics │ │update    │  │writer    │
+│merchant- │ │spec      │ │builder  │ │retro-  │ │experi- │ │decision- │  │quarterly-│
+│research  │ │          │ │sprint-  │ │facil.  │ │ment-   │ │record    │  │plan      │
+│merchant- │ │          │ │scope    │ │        │ │review  │ │meeting-  │  │          │
+│journey   │ │          │ │         │ │        │ │        │ │prep      │  │          │
+└────┬─────┘ └────┬─────┘ └────┬────┘ └───┬────┘ └───┬────┘ └─────┬────┘  └─────┬────┘
      │            │            │           │          │            │            │
      └────────────┴──────────┬─┴───────────┴──────────┴────────────┴────────────┘
                              │
