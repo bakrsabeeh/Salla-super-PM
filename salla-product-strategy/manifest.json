@@ -1,0 +1,11 @@
+{
+  "name": "salla-product-strategy",
+  "version": "1.0.0",
+  "description": "Product strategy skills for Salla PMs",
+  "skills": [
+    "salla-pm",
+    "salla-setup",
+    "salla-briefing",
+    "salla-dashboard"
+  ]
+}

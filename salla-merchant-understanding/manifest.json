@@ -1,0 +1,13 @@
+{
+  "name": "salla-merchant-understanding",
+  "version": "1.0.0",
+  "description": "Merchant understanding skills for Salla PMs",
+  "skills": [
+    "merchant-persona",
+    "merchant-research",
+    "merchant-journey",
+    "competitor-intel",
+    "opportunity-assessment",
+    "feedback-synthesis"
+  ]
+}

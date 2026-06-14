@@ -1,0 +1,11 @@
+{
+  "name": "salla-communication",
+  "version": "1.0.0",
+  "description": "Communication skills for Salla PMs",
+  "skills": [
+    "status-update",
+    "decision-record",
+    "meeting-prep",
+    "retro-facilitator"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "salla-planning",
+  "version": "1.0.0",
+  "description": "Planning and metrics skills for Salla PMs",
+  "skills": [
+    "prioritize",
+    "roadmap-builder",
+    "sprint-scope",
+    "platform-metrics",
+    "experiment-review",
+    "okr-writer",
+    "quarterly-plan"
+  ]
+}
