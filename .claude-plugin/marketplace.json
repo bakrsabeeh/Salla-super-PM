@@ -1,7 +1,7 @@
 {
+  "type": "marketplace",
   "name": "Salla PM OS",
   "version": "1.0.0",
-  "description": "PM Skills for AI Agents - A collection of AI agent skills built for Salla Platform product managers",
-  "author": "Salla Platform PM Team",
-  "license": "MIT"
+  "description": "PM Skills for AI Agents",
+  "author": "Salla Platform PM Team"
 }
