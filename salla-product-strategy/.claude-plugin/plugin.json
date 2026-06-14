@@ -1,0 +1,18 @@
+{
+  "name": "salla-product-strategy",
+  "version": "2.0.0",
+  "description": "Product strategy skills: OKRs, quarterly planning, and strategic alignment. Build Salla-aware strategies aligned with platform pillars and merchant segments.",
+  "author": {
+    "name": "Salla Platform PM Team",
+    "url": "https://github.com/bakrsabeeh/Salla-super-PM"
+  },
+  "keywords": [
+    "product-management",
+    "salla",
+    "strategy",
+    "okrs",
+    "quarterly-planning",
+    "roadmapping"
+  ],
+  "license": "MIT"
+}

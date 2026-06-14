@@ -1,0 +1,18 @@
+{
+  "name": "salla-discovery",
+  "version": "2.0.0",
+  "description": "Discovery and validation skills: feedback synthesis, competitive intelligence, and opportunity assessment. Validate ideas with Salla market context.",
+  "author": {
+    "name": "Salla Platform PM Team",
+    "url": "https://github.com/bakrsabeeh/Salla-super-PM"
+  },
+  "keywords": [
+    "product-management",
+    "salla",
+    "discovery",
+    "competitive-analysis",
+    "market-research",
+    "opportunity-assessment"
+  ],
+  "license": "MIT"
+}

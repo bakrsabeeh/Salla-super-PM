@@ -1,0 +1,18 @@
+{
+  "name": "salla-measure",
+  "version": "2.0.0",
+  "description": "Measurement skills: platform metrics review and experiment analysis. Track GMV, active merchants, NPS, and pillar KPIs. Analyze A/B tests with merchant-tier breakdowns.",
+  "author": {
+    "name": "Salla Platform PM Team",
+    "url": "https://github.com/bakrsabeeh/Salla-super-PM"
+  },
+  "keywords": [
+    "product-management",
+    "salla",
+    "measurement",
+    "metrics",
+    "analytics",
+    "experimentation"
+  ],
+  "license": "MIT"
+}

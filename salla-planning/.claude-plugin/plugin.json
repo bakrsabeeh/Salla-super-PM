@@ -1,0 +1,18 @@
+{
+  "name": "salla-planning",
+  "version": "2.0.0",
+  "description": "Planning skills: prioritization, roadmap building, sprint scoping. Score features with Salla Weighted RICE, account for compliance overhead and Arabic/mobile multipliers.",
+  "author": {
+    "name": "Salla Platform PM Team",
+    "url": "https://github.com/bakrsabeeh/Salla-super-PM"
+  },
+  "keywords": [
+    "product-management",
+    "salla",
+    "planning",
+    "prioritization",
+    "roadmap",
+    "sprint-planning"
+  ],
+  "license": "MIT"
+}

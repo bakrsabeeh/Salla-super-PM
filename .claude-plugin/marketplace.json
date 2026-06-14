@@ -1,41 +1,65 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "salla-pm-os",
+  "name": "Salla-super-PM",
   "version": "2.0.0",
-  "description": "Structured AI workflows for Salla Platform product managers. 24 domain-specific PM skills across 5 plugins — from merchant understanding to strategy, execution, planning, and communication. Salla platform-aware with merchant segments, compliance context, and market-specific insights.",
+  "description": "The Salla PM OS Marketplace: 24 specialized AI workflows for product managers building on the Salla Platform. Strategic planning, merchant understanding, execution, measurement, and communication — all pre-loaded with Salla's 7 pillars, 4 merchant segments, Saudi market context (ZATCA, PDPL, SAMA), competitors, seasonality, and Arabic-first design.",
   "owner": {
     "name": "Salla Platform PM Team",
-    "url": "https://github.com/bakrsabeeh/salla-pm-os"
+    "url": "https://github.com/bakrsabeeh/Salla-super-PM"
   },
   "plugins": [
     {
+      "name": "salla-core",
+      "description": "Gateway, onboarding, dashboards, and daily briefings. Start here for Salla-aware product management.",
+      "source": "./salla-core",
+      "category": "product-management"
+    },
+    {
       "name": "salla-merchant-understanding",
-      "description": "Merchant understanding skills for Salla PMs: personas, research, journey mapping, feedback synthesis, competitor intelligence, and opportunity assessment. Deep dive into merchant needs, behaviors, and market context.",
+      "description": "Merchant understanding skills: personas, research, journey mapping. Deep dive into merchant needs, behaviors, segments, and pain points.",
       "source": "./salla-merchant-understanding",
       "category": "product-management"
     },
     {
+      "name": "salla-discovery",
+      "description": "Discovery and validation: feedback synthesis, competitive intelligence, opportunity assessment. Validate ideas with Salla market context and Arabic sources.",
+      "source": "./salla-discovery",
+      "category": "product-management"
+    },
+    {
       "name": "salla-product-strategy",
-      "description": "Product strategy skills for Salla PMs: Salla platform context, briefings, setup guides, dashboards, and strategic planning. Leverage Salla-specific insights, compliance requirements (SAMA, ZATCA, PDPL), and merchant segments.",
+      "description": "Product strategy: OKRs, quarterly planning, strategic alignment. Build Salla-aware strategies aligned with platform pillars and merchant segments.",
       "source": "./salla-product-strategy",
       "category": "product-management"
     },
     {
-      "name": "salla-execution",
-      "description": "Execution and product management skills: PRDs, specification refinement, and launch planning. Generate Salla-aware PRDs with user stories, Gherkin acceptance criteria, compliance flags, and cross-pillar dependencies.",
-      "source": "./salla-execution",
+      "name": "salla-define",
+      "description": "Specification and PRD writing: Salla-aware PRDs, compliance pre-checks, Arabic/mobile acceptance criteria, Gherkin stories. Engineering-ready specs.",
+      "source": "./salla-define",
       "category": "product-management"
     },
     {
       "name": "salla-planning",
-      "description": "Planning and metrics skills for Salla PMs: prioritization frameworks, roadmap building, sprint scoping, platform metrics, experiment review, OKRs, and quarterly planning. Track what matters to Salla merchants and business.",
+      "description": "Planning and prioritization: feature scoring, roadmap building, sprint scoping. RICE scoring with Salla multipliers for compliance and Arabic/mobile work.",
       "source": "./salla-planning",
       "category": "product-management"
     },
     {
+      "name": "salla-execution",
+      "description": "Execution: launch planning, retrospectives, incident post-mortems. Safe launches with ZATCA, Arabic QA, mobile QA gates and blameless retros.",
+      "source": "./salla-execution",
+      "category": "product-management"
+    },
+    {
       "name": "salla-communication",
-      "description": "Communication skills for Salla PMs: status updates, decision records, meeting prep, and retrospective facilitation. Communicate strategy, decisions, and progress with stakeholders clearly and effectively.",
+      "description": "Team alignment and stakeholder communication: status updates, decision records, meeting prep. Multi-audience communication, decision logging, Salla meetings.",
       "source": "./salla-communication",
+      "category": "product-management"
+    },
+    {
+      "name": "salla-measure",
+      "description": "Measurement and analytics: metrics review, experiment analysis. Track GMV, active merchants, NPS, pillar KPIs with seasonality awareness. A/B test analysis by merchant tier.",
+      "source": "./salla-measure",
       "category": "product-management"
     }
   ]

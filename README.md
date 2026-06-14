@@ -1,199 +1,362 @@
-# Salla PM OS — PM Skills for AI Agents
+![GitHub stars](https://img.shields.io/github/stars/bakrsabeeh/Salla-super-PM)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](https://github.com/bakrsabeeh/Salla-super-PM/blob/main/LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/bakrsabeeh/Salla-super-PM/blob/main/CONTRIBUTING.md)
 
-A collection of AI agent skills built for Salla Platform product managers. Works with Claude Code and any agent that supports markdown-based skills. Every skill is pre-loaded with Salla platform context — pillars, merchant segments, Saudi market regulations, competitors — so you never have to explain what Salla is.
+# Salla Super PM — PM Skills Marketplace for Salla Platform
 
-Built for the Salla Platform PM team. Need to add a skill or improve one? [Open a PR](#contributing).
+> 24 AI skills and 24 guided workflows across 9 plugins. Claude Code, Cowork, and more. From discovery to strategy, execution, measurement, and communication — with Salla platform context built in.
 
-Run into a problem or have a question? Open an issue — we're happy to help.
+**Every skill knows Salla's 7 pillars, 4 merchant segments, Saudi market regulations, competitors, seasonality, and is Arabic-first.**
 
-## What are Skills?
+Designed for Claude Code and Cowork. Skills compatible with other AI assistants.
 
-Skills are markdown files that give AI agents specialized knowledge and workflows for specific tasks. When you add these to your project, your agent can recognize when you're working on a PM task and apply the right frameworks, Salla-specific context, and best practices automatically.
+## Start Here
 
-## How Skills Work Together
+New merchant feature idea? → `/salla-briefing` + `/opportunity-assessment`  
+Need strategic clarity? → `/okr-writer` + `/quarterly-plan`  
+Writing a PRD? → `/write-prd` (with compliance pre-check, Arabic/mobile ACs, Gherkin stories)  
+Planning a launch? → `/launch-plan` (ZATCA, Arabic QA, mobile QA gates)  
+Measuring impact? → `/platform-metrics` or `/experiment-review`
 
-Skills reference each other and build on shared context. The `platform-pillars` knowledge file is the foundation — every skill reads it first to understand Salla's 7 product pillars, merchant segments, Saudi market context (VAT, ZATCA, SAMA, PDPL), and competitors before doing anything.
+## Why Salla Super PM?
 
-```
-                            ┌──────────────────────────────────────┐
-                            │           platform-pillars           │
-                            │    (read by all other skills first)  │
-                            └──────────────┬───────────────────────┘
-                                           │
-    ┌──────────────┬────────────┬──────────┼──────────┬─────────────┬──────────────┐
-    ▼              ▼            ▼          ▼          ▼             ▼              ▼
-┌──────────┐ ┌──────────┐ ┌─────────┐ ┌────────┐ ┌────────┐ ┌──────────┐  ┌──────────┐
-│ Merchant │ │  Define  │ │  Plan   │ │Deliver │ │Measure │ │Communicate│ │ Strategy │
-│  Under-  │ │          │ │         │ │        │ │        │ │           │ │          │
-│ standing │ │          │ │         │ │        │ │        │ │           │ │          │
-├──────────┤ ├──────────┤ ├─────────┤ ├────────┤ ├────────┤ ├──────────┤  ├──────────┤
-│merchant- │ │write-prd │ │prioritize│ │launch-│ │platform│ │status-   │  │okr-      │
-│persona   │ │refine-   │ │roadmap- │ │plan    │ │metrics │ │update    │  │writer    │
-│merchant- │ │spec      │ │builder  │ │retro-  │ │experi- │ │decision- │  │quarterly-│
-│research  │ │          │ │sprint-  │ │facil.  │ │ment-   │ │record    │  │plan      │
-│merchant- │ │          │ │scope    │ │        │ │review  │ │meeting-  │  │          │
-│journey   │ │          │ │         │ │        │ │        │ │prep      │  │          │
-└────┬─────┘ └────┬─────┘ └────┬────┘ └───┬────┘ └───┬────┘ └─────┬────┘  └─────┬────┘
-     │            │            │           │          │            │            │
-     └────────────┴──────────┬─┴───────────┴──────────┴────────────┴────────────┘
-                             │
-         Skills cross-reference each other:
-           write-prd ↔ refine-spec ↔ launch-plan
-           merchant-persona → merchant-journey → write-prd
-           platform-metrics ↔ okr-writer ↔ quarterly-plan
-           competitor-intel → opportunity-assessment → write-prd
-           feedback-synthesis → merchant-persona → merchant-journey
-```
+Generic AI gives you text. **Salla Super PM gives you Salla-aware structure.**
 
-See each skill's **Related Skills** section for the full dependency map.
+Each skill encodes a proven PM framework tailored to Salla's market, compliance environment, and merchant base — and walks you through it step by step. You get the rigor of modern PM practice built into your daily workflow, not sitting on a bookshelf.
 
-## Available Skills
+**Pre-loaded Salla context:**
+- **7 platform pillars**: Store Builder, Checkout & Cart, SallaPayments, Salla Shipping, App Store, Merchant Analytics, Loyalty & CRM
+- **4 merchant segments**: Nano (0–50 orders/mo), SMB (50–500), Mid-Market (500–5K), Enterprise (5K+)
+- **Saudi market**: VAT 15%, Mada / STC Pay / Apple Pay / Tamara / Tabby, SMSA / Aramex / Naqel / J&T, ZATCA e-invoicing, SAMA, PDPL
+- **Competitors**: Zid (primary local), Shopify (global benchmark), Youcan, Expandcart, WooCommerce
+- **Seasonality**: Ramadan, Eid Al-Fitr, Eid Al-Adha, White Friday, Saudi National Day (Sep 23), 11.11
+- **Arabic-first**: RTL, bilingual (AR/EN), Hijri calendar, mobile-first (>70% of Salla merchant traffic)
 
-| Skill | Description |
-|-------|-------------|
-| [salla-pm](skills/salla-pm/) | Gateway skill. Routes plain-language requests to the right skill. Start here. |
-| [salla-setup](skills/salla-setup/) | Onboarding wizard. Creates your knowledge base with Salla context in 3-4 interactions. |
-| [salla-dashboard](skills/salla-dashboard/) | Single-page status overview — OKR health, sprint status, launches, metrics, compliance queue. |
-| [salla-briefing](skills/salla-briefing/) | Daily PM briefing. Scans all knowledge files and surfaces what matters today with a clear "start here." |
-| [feedback-synthesis](skills/feedback-synthesis/) | Analyze merchant feedback from CS tickets, NPS, app reviews, or Slack. Arabic and English. |
-| [competitor-intel](skills/competitor-intel/) | Research a competitor and produce a battlecard. Pre-seeded with Zid, Shopify, Youcan, Expandcart. Searches Arabic sources. |
-| [opportunity-assessment](skills/opportunity-assessment/) | Validate a product idea with market sizing, merchant demand, platform feasibility, and strategic fit. Returns GO / NO-GO. |
-| [merchant-persona](skills/merchant-persona/) | Build a Salla merchant persona. Uses Salla's 4 segments: Nano, SMB, Mid-Market, Enterprise. Saudi/GCC context built in. |
-| [merchant-research](skills/merchant-research/) | Plan merchant interviews or synthesize existing research. Generates bilingual interview guides. |
-| [merchant-journey](skills/merchant-journey/) | Map a merchant's journey through a Salla flow. Arabic/mobile-first. Surfaces gaps and opportunities by pillar. |
-| [okr-writer](skills/okr-writer/) | Create or update OKRs for a Salla pillar. Uses canonical Salla metric definitions (GMV, Active Merchants, NPS, etc.). |
-| [quarterly-plan](skills/quarterly-plan/) | Build an execution plan for a quarter — sprint-by-sprint, compliance calendar, cross-pillar dependencies. |
-| [write-prd](skills/write-prd/) | Generate a full PRD with Salla platform context, compliance pre-check, Arabic/mobile acceptance criteria, and Gherkin stories. |
-| [refine-spec](skills/refine-spec/) | Review a PRD for missing edge cases, weak acceptance criteria, Arabic/mobile gaps, and compliance blind spots. |
-| [prioritize](skills/prioritize/) | Score features with Salla Weighted RICE — includes OKR alignment, compliance overhead, and Arabic/mobile multipliers. |
-| [roadmap-builder](skills/roadmap-builder/) | Build or update a pillar roadmap. OKR-led, compliance-honest about timelines, cross-pillar dependency mapped. |
-| [sprint-scope](skills/sprint-scope/) | Scope a sprint from the roadmap and backlog. Accounts for Arabic QA overhead, compliance gates, and cross-pillar blocks. |
-| [launch-plan](skills/launch-plan/) | Generate a launch checklist with Salla-specific gates: ZATCA, Arabic copy review, mobile QA, CS briefing, rollback plan. |
-| [retro-facilitator](skills/retro-facilitator/) | Facilitate a sprint retro or blameless post-mortem. Probes Salla-specific friction: compliance slippage, Arabic QA, cross-pillar blocks. |
-| [status-update](skills/status-update/) | Generate three versions of the same update: engineering (technical), leadership (business impact), merchant-facing (Arabic-first). |
-| [decision-record](skills/decision-record/) | Log a decision with context, options, rationale, compliance impact, Arabic/mobile impact, and revisit conditions. |
-| [meeting-prep](skills/meeting-prep/) | Prepare for any Salla meeting: sprint planning, CPO review, cross-pillar sync, merchant interview, design review. |
-| [platform-metrics](skills/platform-metrics/) | Review GMV, active merchants, orders, NPS, and pillar-specific KPIs. Seasonality-aware (Ramadan, Eid, White Friday). |
-| [experiment-review](skills/experiment-review/) | Analyze A/B test results with significance testing, segment breakdown by merchant tier, and a clear rollout recommendation. |
+## How It Works (Skills, Commands, Plugins)
+
+**Skills** are the building blocks. Each skill gives Claude domain knowledge, analytical frameworks, or a guided workflow for a specific Salla PM task.
+
+Skills load automatically when relevant — no invocation needed. For explicit invocation, use `/plugin-name:skill-name` or `/skill-name` (Claude adds the prefix).
+
+**Commands** are user-triggered workflows invoked with `/command-name`. They chain one or more skills into end-to-end processes. For example, `/launch-plan` chains PRD acceptance criteria, compliance gates, Arabic QA, and CS prep into a launch checklist.
+
+**Plugins** group related skills and commands into installable packages. Each plugin covers a Salla PM domain — discovery, strategy, execution, measurement, communication.
+
+Commands flow into each other, matching your PM workflow. After any command completes, it suggests relevant next commands — just follow the prompts.
 
 ## Installation
 
-### Option 1: Claude Code Plugin (Recommended)
+### Claude Cowork (recommended for non-developers)
+
+1. Open **Customize** (bottom-left)
+2. Go to **Browse plugins** → **Personal** → **+**
+3. Select **Add marketplace from GitHub**
+4. Enter: `bakrsabeeh/Salla-super-PM`
+
+All 9 plugins install automatically. You get both commands (`/write-prd`, `/launch-plan`, etc.) and skills.
+
+### Claude Code (CLI)
 
 ```bash
-claude plugin add bakrsabeeh/salla-pm-os
+# Step 1: Add the marketplace
+claude plugin marketplace add bakrsabeeh/Salla-super-PM
+
+# Step 2: Install individual plugins (or all at once)
+claude plugin install salla-core@Salla-super-PM
+claude plugin install salla-merchant-understanding@Salla-super-PM
+claude plugin install salla-discovery@Salla-super-PM
+claude plugin install salla-product-strategy@Salla-super-PM
+claude plugin install salla-define@Salla-super-PM
+claude plugin install salla-planning@Salla-super-PM
+claude plugin install salla-execution@Salla-super-PM
+claude plugin install salla-communication@Salla-super-PM
+claude plugin install salla-measure@Salla-super-PM
 ```
 
-Then run setup:
-
-```
-/salla-setup
-```
-
-### Option 2: Clone and Copy
+### Codex CLI (OpenAI)
 
 ```bash
-git clone https://github.com/bakrsabeeh/salla-pm-os.git
-cp -r salla-pm-os/skills/* .claude/skills/
-cp -r salla-pm-os/knowledge-templates/* knowledge/
+# Step 1: Add the marketplace
+codex plugin marketplace add bakrsabeeh/Salla-super-PM
+
+# Step 2: Install the plugins you want
+codex plugin add salla-core@Salla-super-PM
+codex plugin add salla-merchant-understanding@Salla-super-PM
+codex plugin add salla-discovery@Salla-super-PM
+# ... (and so on for the remaining plugins)
 ```
 
-### Option 3: Git Submodule
+**What you get:** every skill (the PM frameworks), available to Codex and invocable by name.
+
+**What's different from Claude Code:** the `/slash` commands install but don't run as Codex slash commands. To run a workflow, describe the steps in plain language:
+
+> Run a launch plan for our new payment flow: check ZATCA implications, review Arabic copy, validate mobile QA, brief CS, and document rollback procedures.
+
+**Optional — let Codex turn the workflows into skills.** Because command files ship inside each plugin, you can ask Codex to convert the ones you use most.
+
+### Other AI assistants (skills only)
+
+The `skills/*/SKILL.md` files follow the universal skill format and work with any tool that reads markdown.
+
+| Tool | How to use | What works |
+|------|-----------|------------|
+| **Gemini CLI** | Copy skill folders to `.gemini/skills/` | Skills only |
+| **OpenCode** | Copy skill folders to `.opencode/skills/` | Skills only |
+| **Cursor** | Copy skill folders to `.cursor/skills/` | Skills only |
+| **Kiro** | Copy skill folders to `.kiro/skills/` | Skills only |
 
 ```bash
-git submodule add https://github.com/bakrsabeeh/salla-pm-os.git .claude/salla-pm-os
+# Example: copy all skills for OpenCode (project-level)
+for plugin in salla-*/; do
+  mkdir -p .opencode/skills/
+  cp -r "$plugin/skills/"* .opencode/skills/ 2>/dev/null
+done
+
+# Example: copy all skills for Gemini CLI (global)
+for plugin in salla-*/; do
+  cp -r "$plugin/skills/"* ~/.gemini/skills/ 2>/dev/null
+done
 ```
 
-Then reference skills from `.claude/salla-pm-os/skills/`.
+---
 
-### Option 4: Fork and Customize
+## Available Plugins
 
-1. Fork this repository
-2. Customize skills for your pillar or team's needs
-3. Clone your fork into your project
+<details>
+<summary><strong>1. salla-core</strong> — Gateway, onboarding, dashboards, and daily briefings (4 skills, 4 commands)</summary>
 
-## Usage
+**Skills (4):**
+- `salla-pm` — Salla PM OS gateway. Routes requests to the right skill. Start here.
+- `salla-setup` — Onboarding wizard. Creates your knowledge base with Salla context in 3-4 interactions.
+- `salla-dashboard` — Single-page status: OKRs, launches, metrics, compliance queue.
+- `salla-briefing` — Daily or weekly briefing. What matters today based on your knowledge files.
 
-Once installed, describe what you need in plain language — the gateway skill routes to the right one automatically:
+**Commands (4):**
+- `/salla-pm` — Gateway: route requests, list skills, manage knowledge system
+- `/salla-setup` — Onboarding: create your knowledge base
+- `/salla-dashboard` — Dashboard: see OKR and sprint status at a glance
+- `/salla-briefing` — Briefing: daily or weekly priorities
 
-```
-"Write a PRD for a new payment method"
-→ Uses write-prd skill
+**Examples:**
 
-"What are Zid's strengths and weaknesses?"
-→ Uses competitor-intel skill
+Skills:
+- What should I focus on today?
+- Show me what skills are available
 
-"Build a persona for an SMB fashion merchant"
-→ Uses merchant-persona skill
+Commands:
+- `/salla-pm` show me what's available
+- `/salla-setup` (onboard a new PM)
+- `/salla-dashboard` (see status)
+- `/salla-briefing weekly` (get this week's priorities)
 
-"What should I focus on today?"
-→ Uses salla-briefing skill
+</details>
 
-"Score these features for next quarter"
-→ Uses prioritize skill
+<details>
+<summary><strong>2. salla-merchant-understanding</strong> — Personas, research, journey mapping (3 skills, 3 commands)</summary>
 
-"We're launching the new checkout flow, what do I need?"
-→ Uses launch-plan skill
-```
+**Skills (3):**
+- `merchant-persona` — Build research-backed Salla merchant personas for Nano, SMB, Mid-Market, Enterprise.
+- `merchant-research` — Plan merchant interviews or synthesize research. Bilingual guides.
+- `merchant-journey` — Map merchant journeys through Salla flows. Arabic/mobile-first.
 
-You can also invoke skills directly:
+**Commands (3):**
+- `/merchant-persona <segment>` — Build a persona (e.g., SMB fashion, Enterprise marketplace)
+- `/merchant-research <goal>` — Plan interviews or synthesize findings
+- `/merchant-journey <flow>` — Map a journey with pain points by pillar
 
-```
-/write-prd checkout-payment-methods
-/launch-plan merchant-onboarding-v2
-/salla-briefing
-/competitor-intel zid
-/platform-metrics
-/merchant-persona smb-fashion
-```
+**Examples:**
 
-## Skill Categories
+Skills:
+- We need to understand SMB dropshippers better. What do they care about?
+- Help me analyze the 20 interviews we did with Mid-Market merchants
 
-### Core
-- `salla-pm` — Gateway: routes requests, lists skills, manages the knowledge system
-- `salla-setup` — Onboarding wizard: creates knowledge base with Salla context in 3-4 interactions
-- `salla-dashboard` — Single-page status overview
-- `salla-briefing` — Daily briefing with prioritized actions
+Commands:
+- `/merchant-persona SMB fashion seller`
+- `/merchant-research synthesis — I have 15 interview transcripts`
+- `/merchant-journey Enterprise multi-channel store setup`
 
-### Merchant Understanding
-- `merchant-persona` — Build research-backed Salla merchant personas
-- `merchant-research` — Plan merchant interviews and synthesize findings
-- `merchant-journey` — Map merchant journeys with pain points and opportunities
+</details>
 
-### Discovery
-- `feedback-synthesis` — Synthesize merchant feedback from any source, Arabic and English
-- `competitor-intel` — Battlecards for Zid, Shopify, Youcan, Expandcart, and others
-- `opportunity-assessment` — Validate ideas with GO / NO-GO recommendation
+<details>
+<summary><strong>3. salla-discovery</strong> — Feedback synthesis, competitive intelligence, opportunity assessment (3 skills, 3 commands)</summary>
 
-### Strategy
-- `okr-writer` — Create or update pillar OKRs with Salla's canonical metrics
-- `quarterly-plan` — Build a sprint-by-sprint execution plan for the quarter
+**Skills (3):**
+- `feedback-synthesis` — Analyze merchant feedback from CS tickets, NPS, app reviews, Slack. Arabic and English.
+- `competitor-intel` — Research competitors. Pre-seeded with Zid, Shopify, Youcan, Expandcart. Searches Arabic sources.
+- `opportunity-assessment` — Validate ideas with market sizing, merchant demand, feasibility, strategic fit. GO/NO-GO.
 
-### Define
-- `write-prd` — Full PRD with compliance pre-check, Arabic/mobile ACs, Gherkin stories
-- `refine-spec` — Sharpen a spec: edge cases, Arabic/mobile gaps, compliance blind spots
+**Commands (3):**
+- `/feedback-synthesis <source>` — Analyze feedback from CSV, surveys, chat, transcripts
+- `/competitor-intel <name>` — Produce a battlecard (Zid, Shopify, Youcan, etc.)
+- `/opportunity-assessment <idea>` — Validate and get a GO/NO-GO recommendation
 
-### Plan
-- `prioritize` — Salla Weighted RICE scoring
-- `roadmap-builder` — Pillar roadmap with OKR alignment and compliance calendar
-- `sprint-scope` — Sprint scoping with Salla-specific readiness checks
+**Examples:**
 
-### Deliver
-- `launch-plan` — Launch checklist with ZATCA, Arabic QA, mobile QA, CS prep gates
-- `retro-facilitator` — Sprint retros and blameless post-mortems
+Skills:
+- We have 200 app store reviews about checkout. What are merchants saying?
+- How does Zid compare to us on merchant onboarding?
+- Should we build a subscription product for SMBs?
 
-### Communicate
-- `status-update` — Three-audience updates: engineering, leadership, merchant-facing (Arabic-first)
-- `decision-record` — Decision log with compliance and Arabic/mobile impact fields
-- `meeting-prep` — Agendas and talking points for any Salla PM meeting
+Commands:
+- `/feedback-synthesis [paste support ticket CSV]`
+- `/competitor-intel youcan payments`
+- `/opportunity-assessment buy-now-pay-later for checkout`
 
-### Measure
-- `platform-metrics` — GMV, active merchants, NPS, and pillar KPI reviews
-- `experiment-review` — A/B test analysis with merchant-tier segment breakdown
+</details>
+
+<details>
+<summary><strong>4. salla-product-strategy</strong> — OKRs, quarterly planning (2 skills, 2 commands)</summary>
+
+**Skills (2):**
+- `okr-writer` — Create OKRs for a Salla pillar using canonical metrics (GMV, Active Merchants, NPS, Compliance Score).
+- `quarterly-plan` — Build quarter-long execution plans — sprint-by-sprint, compliance calendar, cross-pillar dependencies.
+
+**Commands (2):**
+- `/okr-writer <pillar>` — Create OKRs for Store Builder, Checkout, etc.
+- `/quarterly-plan <quarter and pillar>` — Build sprint-by-sprint plan
+
+**Examples:**
+
+Skills:
+- We need to set OKRs for Checkout & Cart this quarter. What should we measure?
+- Help us plan Q3 with all our commitments and compliance gates factored in
+
+Commands:
+- `/okr-writer checkout-and-cart q3-2026`
+- `/quarterly-plan Q3 store-builder`
+
+</details>
+
+<details>
+<summary><strong>5. salla-define</strong> — PRD writing, specification refinement (2 skills, 2 commands)</summary>
+
+**Skills (2):**
+- `write-prd` — Full PRD with Salla platform context, compliance pre-check, Arabic/mobile ACs, Gherkin stories.
+- `refine-spec` — Review a PRD for missing edge cases, weak ACs, Arabic/mobile gaps, compliance blind spots.
+
+**Commands (2):**
+- `/write-prd <feature>` — Generate engineering-ready PRD
+- `/refine-spec <PRD>` — Sharpen your spec and catch blind spots
+
+**Examples:**
+
+Skills:
+- I need a PRD for new checkout payment routing with ZATCA and Arabic UX built in
+- Can you review my draft PRD? Make sure I didn't miss edge cases
+
+Commands:
+- `/write-prd checkout payment method routing`
+- `/refine-spec [paste my draft PRD]`
+
+</details>
+
+<details>
+<summary><strong>6. salla-planning</strong> — Prioritization, roadmapping, sprint scoping (3 skills, 3 commands)</summary>
+
+**Skills (3):**
+- `prioritize` — Score features with Salla Weighted RICE (OKR alignment, compliance overhead, Arabic/mobile multipliers).
+- `roadmap-builder` — Build OKR-led roadmaps. Compliance-honest timelines, cross-pillar dependencies mapped.
+- `sprint-scope` — Scope realistic sprints. Accounts for Arabic QA, compliance gates, cross-pillar blocks.
+
+**Commands (3):**
+- `/prioritize <backlog>` — Rank features by RICE score with Salla multipliers
+- `/roadmap-builder <pillar and timeframe>` — Build a pillar roadmap
+- `/sprint-scope <sprint>` — Scope a realistic sprint
+
+**Examples:**
+
+Skills:
+- We have 15 features. How should we prioritize them?
+- Help us plan the Store Builder roadmap for 2026
+- Can we really fit all this in sprint 2 of Q3?
+
+Commands:
+- `/prioritize [paste backlog CSV]`
+- `/roadmap-builder store-builder 2026`
+- `/sprint-scope sprint 2 — Q3 checkout redesign`
+
+</details>
+
+<details>
+<summary><strong>7. salla-execution</strong> — Launch planning, retrospectives (2 skills, 2 commands)</summary>
+
+**Skills (2):**
+- `launch-plan` — Launch checklists with Salla-specific gates: ZATCA, Arabic copy, mobile QA, CS briefing, rollback.
+- `retro-facilitator` — Sprint retros and blameless post-mortems. Probes compliance slippage, Arabic QA, cross-pillar blocks.
+
+**Commands (2):**
+- `/launch-plan <feature>` — Generate launch checklist and rollout timeline
+- `/retro-facilitator <sprint or incident>` — Run a retro or post-mortem
+
+**Examples:**
+
+Skills:
+- We're launching new payment methods next week. What's our checklist?
+- We had issues with the last sprint. Let's understand what went wrong
+
+Commands:
+- `/launch-plan checkout payment routing`
+- `/retro-facilitator sprint 2 — what slowed us down`
+- `/retro-facilitator post-mortem — ZATCA gate failed mid-sprint`
+
+</details>
+
+<details>
+<summary><strong>8. salla-communication</strong> — Status updates, decision records, meeting prep (3 skills, 3 commands)</summary>
+
+**Skills (3):**
+- `status-update` — Three versions: engineering (technical), leadership (business impact), merchant-facing (Arabic-first).
+- `decision-record` — Log decisions with context, options, rationale, compliance impact, Arabic/mobile impact.
+- `meeting-prep` — Prepare for any Salla meeting: sprint planning, CPO review, cross-pillar sync, interviews, design reviews.
+
+**Commands (3):**
+- `/status-update <topic>` — Generate three audience-tailored versions
+- `/decision-record <decision>` — Log a decision with full context
+- `/meeting-prep <meeting type>` — Prepare agenda, talking points, materials
+
+**Examples:**
+
+Skills:
+- I need to update stakeholders on Q2 progress in different ways for different audiences
+- We decided to use Tamara over Tabby. Let me document why
+- I'm preparing for a CPO review next week
+
+Commands:
+- `/status-update Q2 checkout redesign launch`
+- `/decision-record should we build or buy merchant analytics`
+- `/meeting-prep cpo review — Q2 wrap-up`
+
+</details>
+
+<details>
+<summary><strong>9. salla-measure</strong> — Metrics review, experiment analysis (2 skills, 2 commands)</summary>
+
+**Skills (2):**
+- `platform-metrics` — Review GMV, active merchants, NPS, pillar KPIs. Seasonality-aware (Ramadan, Eid, White Friday).
+- `experiment-review` — A/B test analysis with significance testing, segment breakdown by merchant tier, rollout recommendation.
+
+**Commands (2):**
+- `/platform-metrics <metric or period>` — Review metrics and identify trends, anomalies, opportunities
+- `/experiment-review <experiment>` — Analyze results and get rollout recommendation
+
+**Examples:**
+
+Skills:
+- What's driving our GMV lift this month? Is it real growth or Ramadan effect?
+- We ran a checkout redesign A/B test. What should we do with the results?
+
+Commands:
+- `/platform-metrics Q2 performance`
+- `/platform-metrics gmv by merchant segment`
+- `/experiment-review checkout redesign test results`
+
+</details>
+
+---
 
 ## Salla Context Built In
 
-Every skill is aware of:
+Every skill and command is aware of:
 
 - **7 platform pillars**: Store Builder, Checkout & Cart, SallaPayments, Salla Shipping, App Store, Merchant Analytics, Loyalty & CRM
 - **4 merchant segments**: Nano (0–50 orders/mo), SMB (50–500), Mid-Market (500–5K), Enterprise (5K+)
@@ -210,4 +373,4 @@ Skills are plain markdown files — no compiled code, no build step. Read the ex
 
 ## License
 
-Internal — Salla Platform PM team.
+MIT
