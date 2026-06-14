@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "salla-pm-os",
   "version": "1.0.0",
   "description": "PM Skills for AI Agents - A collection of AI agent skills built for Salla Platform product managers",

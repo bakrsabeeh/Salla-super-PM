@@ -1,0 +1,31 @@
+{
+  "name": "salla-pm-skills",
+  "version": "1.0.0",
+  "description": "Comprehensive PM skills for Salla platform",
+  "skills": [
+    "write-prd",
+    "refine-spec",
+    "prioritize",
+    "roadmap-builder",
+    "sprint-scope",
+    "launch-plan",
+    "retro-facilitator",
+    "platform-metrics",
+    "experiment-review",
+    "status-update",
+    "decision-record",
+    "meeting-prep",
+    "okr-writer",
+    "quarterly-plan",
+    "merchant-persona",
+    "merchant-research",
+    "merchant-journey",
+    "competitor-intel",
+    "opportunity-assessment",
+    "feedback-synthesis",
+    "salla-pm",
+    "salla-setup",
+    "salla-briefing",
+    "salla-dashboard"
+  ]
+}
