@@ -1,35 +1,18 @@
 {
-  "type": "marketplace",
-  "name": "Salla PM OS",
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "salla-pm-os",
   "version": "1.0.0",
   "description": "PM Skills for AI Agents - A collection of AI agent skills built for Salla Platform product managers",
-  "author": "Salla Platform PM Team",
-  "repository": "https://github.com/bakrsabeeh/salla-pm-os",
-  "license": "MIT",
-  "skills": [
-    "skills/write-prd/SKILL.md",
-    "skills/refine-spec/SKILL.md",
-    "skills/prioritize/SKILL.md",
-    "skills/roadmap-builder/SKILL.md",
-    "skills/sprint-scope/SKILL.md",
-    "skills/launch-plan/SKILL.md",
-    "skills/retro-facilitator/SKILL.md",
-    "skills/platform-metrics/SKILL.md",
-    "skills/experiment-review/SKILL.md",
-    "skills/status-update/SKILL.md",
-    "skills/decision-record/SKILL.md",
-    "skills/meeting-prep/SKILL.md",
-    "skills/okr-writer/SKILL.md",
-    "skills/quarterly-plan/SKILL.md",
-    "skills/merchant-persona/SKILL.md",
-    "skills/merchant-research/SKILL.md",
-    "skills/merchant-journey/SKILL.md",
-    "skills/competitor-intel/SKILL.md",
-    "skills/opportunity-assessment/SKILL.md",
-    "skills/feedback-synthesis/SKILL.md",
-    "skills/salla-pm/SKILL.md",
-    "skills/salla-setup/SKILL.md",
-    "skills/salla-briefing/SKILL.md",
-    "skills/salla-dashboard/SKILL.md"
+  "owner": {
+    "name": "Salla Platform PM Team",
+    "url": "https://github.com/bakrsabeeh/salla-pm-os"
+  },
+  "plugins": [
+    {
+      "name": "salla-pm-skills",
+      "description": "Comprehensive PM skills for Salla platform: product discovery, strategy, execution, planning, and communication",
+      "source": "./skills",
+      "category": "product-management"
+    }
   ]
 }
