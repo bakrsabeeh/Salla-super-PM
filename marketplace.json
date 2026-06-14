@@ -1,8 +1,8 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "salla-pm-os",
-  "version": "1.0.0",
-  "description": "PM Skills for AI Agents - Comprehensive AI agent skills built for Salla Platform product managers. Includes merchant understanding, product strategy, execution, planning, and communication workflows.",
+  "version": "2.0.0",
+  "description": "Structured AI workflows for Salla Platform product managers. 24 domain-specific PM skills across 5 plugins — from merchant understanding to strategy, execution, planning, and communication. Salla platform-aware with merchant segments, compliance context, and market-specific insights.",
   "owner": {
     "name": "Salla Platform PM Team",
     "url": "https://github.com/bakrsabeeh/salla-pm-os"
@@ -10,31 +10,31 @@
   "plugins": [
     {
       "name": "salla-merchant-understanding",
-      "description": "Merchant understanding skills: personas, research, journey mapping, feedback synthesis, and competitor intelligence.",
+      "description": "Merchant understanding skills for Salla PMs: personas, research, journey mapping, feedback synthesis, competitor intelligence, and opportunity assessment. Deep dive into merchant needs, behaviors, and market context.",
       "source": "./salla-merchant-understanding",
       "category": "product-management"
     },
     {
       "name": "salla-product-strategy",
-      "description": "Product strategy skills: opportunity assessment, competitive analysis, and strategic planning.",
+      "description": "Product strategy skills for Salla PMs: Salla platform context, briefings, setup guides, dashboards, and strategic planning. Leverage Salla-specific insights, compliance requirements (SAMA, ZATCA, PDPL), and merchant segments.",
       "source": "./salla-product-strategy",
       "category": "product-management"
     },
     {
       "name": "salla-execution",
-      "description": "Execution skills: PRDs, specification refinement, launch planning, and delivery.",
+      "description": "Execution and product management skills: PRDs, specification refinement, and launch planning. Generate Salla-aware PRDs with user stories, Gherkin acceptance criteria, compliance flags, and cross-pillar dependencies.",
       "source": "./salla-execution",
       "category": "product-management"
     },
     {
       "name": "salla-planning",
-      "description": "Planning skills: prioritization, roadmaps, sprints, OKRs, quarterly planning, and metrics.",
+      "description": "Planning and metrics skills for Salla PMs: prioritization frameworks, roadmap building, sprint scoping, platform metrics, experiment review, OKRs, and quarterly planning. Track what matters to Salla merchants and business.",
       "source": "./salla-planning",
       "category": "product-management"
     },
     {
       "name": "salla-communication",
-      "description": "Communication skills: status updates, decision records, meeting prep, and retrospectives.",
+      "description": "Communication skills for Salla PMs: status updates, decision records, meeting prep, and retrospective facilitation. Communicate strategy, decisions, and progress with stakeholders clearly and effectively.",
       "source": "./salla-communication",
       "category": "product-management"
     }
