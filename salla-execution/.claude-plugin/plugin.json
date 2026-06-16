@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "Execution skills: launch planning and retrospectives. Generate launch checklists with Salla-specific gates (ZATCA, Arabic QA, mobile QA, CS prep) and facilitate blameless retros.",
   "author": {
-    "name": "Salla Platform PM Team",
+    "name": "Bakr Sabeeh",
     "url": "https://github.com/bakrsabeeh/Salla-super-PM"
   },
   "keywords": [
